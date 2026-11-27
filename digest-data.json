@@ -2,60 +2,60 @@
   "digestDate": "2026-11-27",
   "stories": [
     {
-      "source": "MIT Technology Review",
-      "headline": "AI's Insatiable Energy Appetite Is Fueling a U.S. Natural Gas Boom — A Strategic Risk for Enterprise AI Commitments",
-      "whatHappened": "MIT Technology Review reports that the surge in data center construction driven by AI workloads is directly driving a new wave of natural gas power plant investment across the United States.",
-      "clientTalkingPoint": "When your clients make AI transformation commitments, they need to price in the energy infrastructure risk — the grid constraints and fossil fuel dependencies tied to data center expansion are becoming a material cost and ESG governance issue, not just a utility footnote.",
-      "originalTitle": "How data centers are driving a US natural-gas boom",
-      "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
+      "source": "Electrek",
+      "headline": "Toyota Enters EREV Race with Highlander 9X — A Strategic Pivot for the World's Largest Automaker",
+      "whatHappened": "Toyota has confirmed its first extended-range EV, the Highlander 9X, will launch in early 2027, marking a significant shift in Toyota's historically cautious EV strategy toward a hybrid-bridge architecture.",
+      "clientTalkingPoint": "Toyota's EREV move signals that even the most conservative OEM is now committing to electrification — not by abandoning ICE overnight, but by using EREV as a low-risk on-ramp. For transformation clients, this is the blueprint: stage your platform shift to manage risk while still moving decisively.",
+      "originalTitle": "Toyota confirms the Highlander 9X will launch as its first EREV with top-tier tech in early 2027",
+      "url": "https://electrek.co/2026/11/27/toyota-confirms-highlander-9x-first-erev-top-tier-tech/",
+      "topic": "Automotive Strategy",
+      "urgency": "High"
+    },
+    {
+      "source": "Electrek",
+      "headline": "Tesla Kills the Cybertruck — What a Flagship Product Discontinuation Signals About EV Portfolio Strategy",
+      "whatHappened": "Elon Musk has discontinued the Tesla Cybertruck, causing used prices to spike to $150K, exposing the risks of building brand identity around a single polarising vehicle platform.",
+      "clientTalkingPoint": "The Cybertruck's discontinuation is a rare case study in what happens when product identity outruns market fit — used prices spiking to $150K reflects cult value, not commercial success. For EV strategy clients, the lesson is clear: bold design must be anchored to scalable demand signals, not just brand theatre.",
+      "originalTitle": "Used Tesla Cybertruck prices jump after Musk kills it, one asks $150K",
+      "url": "https://electrek.co/2026/11/27/used-cybertruck-prices-jump-after-tesla-kills-it/",
+      "topic": "EV & Mobility",
+      "urgency": "High"
+    },
+    {
+      "source": "Electrek",
+      "headline": "Tesla's AI5 Chip Routed to Optimus — The Real Reason Reveals a Manufacturing Intelligence Play",
+      "whatHappened": "Tesla's decision to direct its most advanced AI5 chip to the Optimus humanoid robot — rather than vehicles — suggests a deliberate strategy to dominate AI-powered manufacturing before the automotive AI chip market matures.",
+      "clientTalkingPoint": "If Tesla is prioritising its best silicon for robotics over vehicles, it's not a distraction — it's a vertical integration bet on AI-driven manufacturing cost reduction. For clients in automotive or industrial transformation, this is the signal that the next competitive moat isn't the vehicle itself, it's who controls the intelligent factory.",
+      "originalTitle": "This might be the real reason Elon Musk says Tesla's AI5 chip is going to Optimus",
+      "url": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/",
       "topic": "AI & Enterprise",
       "urgency": "High"
-    },
-    {
-      "source": "Electrek",
-      "headline": "Toyota's First Extended-Range EV Reveals a Critical Strategic Pivot Away from Pure Hybrid Dependence",
-      "whatHappened": "Toyota is about to unveil its first extended-range electric vehicle (EREV), a Highlander-sized model that signals the company is finally moving beyond its long-held hybrid-first stance toward a plug-in extended architecture.",
-      "clientTalkingPoint": "Toyota's EREV move is a bellwether moment — it tells clients in automotive supply chains and mobility that the industry's most conservative major OEM is now conceding that electrification timelines are non-negotiable, which should accelerate supplier and dealer transformation planning.",
-      "originalTitle": "Toyota is about to unveil its first extended-range EV, and it looks like the Highlander",
-      "url": "https://electrek.co/2026/11/25/toyota-reveal-first-erev-looks-like-highlander/",
-      "topic": "EV & Mobility",
-      "urgency": "High"
-    },
-    {
-      "source": "Electrek",
-      "headline": "Waymo Robotaxis Face Public Backlash in Denver — A Warning Signal for Autonomous Deployment Strategy",
-      "whatHappened": "A Denver resident repeatedly trapped and vandalized Waymo robotaxis using traffic cones and eggs, highlighting growing public friction against autonomous vehicle rollouts in new markets.",
-      "clientTalkingPoint": "Technology readiness and regulatory approval are necessary but not sufficient for AV deployment — this incident is a reminder that community trust and change management are the hidden critical path in any autonomous mobility transformation, and clients expanding AV programs need a social license strategy, not just a technical one.",
-      "originalTitle": "Denver man traps Waymo robotaxis with cones, eggs them at least 30 times",
-      "url": "https://electrek.co/2026/11/26/denver-man-cones-eggs-waymo-robotaxis/",
-      "topic": "EV & Mobility",
-      "urgency": "Medium"
     }
   ],
   "additionalHeadlines": [
     {
-      "headline": "EU Delays Tesla Full Self-Driving Approval Vote to December 15 — Regulatory Uncertainty Continues",
+      "headline": "Volvo's 2028 XC60/90 PHEVs Deliver 80 Miles EV Range — Redefining the PHEV Value Proposition",
       "source": "Electrek",
-      "whyRelevant": "Ongoing EU regulatory friction around Tesla FSD is a live case study for clients navigating autonomous feature approvals across jurisdictions — directly relevant to mobility transformation timelines.",
-      "url": "https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/"
+      "whyRelevant": "An 80-mile PHEV range effectively collapses the distinction between PHEV and BEV for most daily drivers — directly relevant to client conversations about fleet electrification transition strategies and OEM platform differentiation.",
+      "url": "https://electrek.co/2026/11/27/review-2028-volvos-xc60-90-phevs-get-80-miles-of-ev-range-changing-the-game/"
     },
     {
-      "headline": "NIO Targets 10,000 Battery Swap Stations and $52B Battery Investment by 2030",
-      "source": "Electrek",
-      "whyRelevant": "NIO's swap infrastructure scale ambition represents an alternative EV ecosystem model that challenges Western charging paradigms — relevant for clients assessing China EV competition and infrastructure strategy.",
-      "url": "https://electrek.co/2026/11/25/nio-10000-battery-swap-stations-52-billion-batteries-2030/"
-    },
-    {
-      "headline": "Tesla Quietly Establishes Company at German Machine Maker EMAG's HQ — Optimus Robot Manufacturing Signal",
-      "source": "Electrek",
-      "whyRelevant": "Tesla embedding inside a precision machining firm in Germany strongly suggests accelerating Optimus humanoid robot manufacturing capability development — a strategic signal for clients tracking Tesla's industrial AI and robotics ambitions.",
-      "url": "https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus/"
+      "headline": "Ford Reveals GT41 Le Mans Hypercar — Heritage Branding Meets Next-Gen Performance Strategy",
+      "source": "Car and Driver",
+      "whyRelevant": "Ford's return to Le Mans prototype racing with the GT41 signals a brand repositioning strategy worth monitoring for a strategic Ford client — motorsport investment as a technology and brand credibility lever.",
+      "url": "https://www.caranddriver.com/news/a74523024/ford-gt41-le-mans-hypercar-revealed/"
     },
     {
       "headline": "Kia, Lucid, and Volkswagen Slash EV Prices by $10,000+ for Black Friday — Demand Pressure Intensifies",
       "source": "Electrek",
-      "whyRelevant": "Aggressive price discounting across multiple EV brands signals persistent demand softness and margin compression, a critical input for clients planning EV business cases or fleet electrification ROI models.",
+      "whyRelevant": "Aggressive Black Friday EV discounting across multiple OEMs points to sustained demand softness and margin compression — a critical signal for clients modelling EV business cases or competitive pricing strategy.",
       "url": "https://electrek.co/2026/11/25/kia-lucid-vw-slash-ev-prices-by-10000-black-friday/"
+    },
+    {
+      "headline": "Prevost Launches 540 kWh Electric Coach with 250-Mile Range — Commercial EV Infrastructure Demands Escalate",
+      "source": "Electrek",
+      "whyRelevant": "A 540 kWh coach bus entering production signals that heavy commercial EV platforms are maturing fast, with major implications for charging infrastructure investment and fleet transformation timelines for mobility clients.",
+      "url": "https://electrek.co/2026/11/27/prevost-h3-45-electric-coach-540-kwh-mcs/"
     }
   ]
 }
