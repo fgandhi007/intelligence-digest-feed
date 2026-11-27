@@ -1,58 +1,55 @@
   {
-  "digestDate": "Saturday, November 7, 2026",
   "stories": [
     {
-      "source": "TechCrunch",
-      "headline": "OpenAI Hits $1.25 Trillion Valuation as AI Infrastructure Arms Race Intensifies",
-      "whatHappened": "OpenAI has reportedly raised an additional $11 billion, pushing its valuation to $1.25 trillion — a signal of continued enterprise conviction in foundational AI platforms despite market uncertainty.",
-      "clientTalkingPoint": "When a single AI company commands a $1.25 trillion valuation, it reframes the question for every enterprise client: you're not deciding whether to adopt AI, you're deciding how exposed you are to the platforms that will define your industry's cost structure for the next decade.",
-      "url": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
+      "source": "",
+      "headline": "",
+      "whatHappened": "",
+      "clientTalkingPoint": ""
     },
     {
-      "source": "TechCrunch",
-      "headline": "Google Acquires Crusoe's Wyoming Data Center as Hyperscalers Race to Lock In AI Compute Capacity",
-      "whatHappened": "Crusoe has sold its troubled Wyoming data center project to Google, reflecting the hyperscaler drive to acquire any viable AI compute infrastructure as demand continues to outpace supply.",
-      "clientTalkingPoint": "Google absorbing distressed data center assets is a bellwether: AI compute scarcity is real and strategic, and clients who haven't audited their cloud and infrastructure dependencies are building transformation roadmaps on an unstable foundation.",
-      "url": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/"
+      "source": "MIT Technology Review",
+      "headline": "AI's Insatiable Energy Appetite Is Fueling a U.S. Natural Gas Renaissance",
+      "whatHappened": "MIT Technology Review reports that the rapid expansion of AI data centers is directly driving a significant boom in U.S. natural gas power plant construction, reshaping energy infrastructure planning.",
+      "clientTalkingPoint": "AI transformation isn't just a software story — your clients' compute ambitions carry real infrastructure costs and carbon exposure; enterprise AI strategy now demands an energy and sustainability chapter from day one."
     },
     {
       "source": "Electrek",
-      "headline": "Tesla Kills the Cybertruck as EV Surge Continues — A Pivotal Moment for Ford and Toyota Strategy",
-      "whatHappened": "Tesla has discontinued the Cybertruck while EV adoption broadly accelerates, reshaping the competitive landscape for legacy OEMs and EV-native brands alike.",
-      "clientTalkingPoint": "Tesla walking away from the Cybertruck while EVs overall are surging tells your automotive clients two things: brand alone doesn't sell EVs, and the window to get product-market fit right is closing fast — Ford and Toyota need a sharper answer on where they win in the next EV cycle.",
-      "url": "https://electrek.co/2026/11/06/podcast-tesla-kills-the-cybertruck-evs-are-surging-and-more/"
+      "headline": "Toyota's First Extended-Range EV Surfaces — A Highlander-Sized Signal of Strategy Shift",
+      "whatHappened": "Toyota is about to unveil its first extended-range EV (EREV), a Highlander-sized model that marks a significant pivot in the automaker's historically cautious approach to full electrification.",
+      "clientTalkingPoint": "Toyota's EREV move tells you they've read the market: range anxiety is still the adoption blocker, and extended-range architecture is the bridge — expect this to reshape competitive positioning across the full-size SUV segment and pressure Ford and GM to respond."
+    },
+    {
+      "source": "Electrek",
+      "headline": "Waymo Vandalism in Denver Signals Growing Public Friction With Autonomous Vehicles",
+      "whatHappened": "A Denver man repeatedly trapped and egged Waymo robotaxis using traffic cones at least 30 times, highlighting escalating public hostility toward autonomous vehicle deployments in new markets.",
+      "clientTalkingPoint": "Technical readiness is only half the AV equation — Waymo's Denver problem is a community trust and change management failure, and it's a cautionary tale for any client deploying autonomous or AI-driven systems in public-facing environments without a stakeholder engagement strategy."
     }
   ],
   "additionalHeadlines": [
     {
-      "headline": "Amazon Deploying 3,000+ TATA Electric Delivery Trucks — Fleet Electrification at Scale Is Now Operational Reality",
+      "headline": "EU Delays Tesla Full Self-Driving Approval Vote Again — Now December 15",
       "source": "Electrek",
-      "whyRelevant": "Amazon's large-scale EV fleet deployment with a non-Western OEM signals that last-mile electrification is moving from pilot to infrastructure — directly relevant to mobility and fleet transformation clients.",
-      "url": "https://electrek.co/2026/11/06/amazon-set-to-deploy-more-than-3000-tata-electric-delivery-trucks/"
+      "whyRelevant": "Regulatory pacing for autonomous driving in Europe remains a critical variable for any mobility transformation roadmap; continued delays signal that FSD market access in the EU is far from certain and clients should not plan around it."
     },
     {
-      "headline": "AI Industry Braces for Policy Shift After Blue Wave Midterms",
-      "source": "TechCrunch",
-      "whyRelevant": "Political shifts reshaping AI regulation is a critical context variable for enterprise AI transformation roadmaps — clients need scenario planning that accounts for a more interventionist regulatory environment.",
-      "url": "https://techcrunch.com/podcast/how-a-blue-wave-midterm-might-reshape-the-ai-industry/"
-    },
-    {
-      "headline": "Tesla Found Liable for Fraud in Solar Roof 'Experiment' Case",
+      "headline": "NIO Targets 10,000 Battery Swap Stations and $52B Battery Investment by 2030",
       "source": "Electrek",
-      "whyRelevant": "A fraud ruling against Tesla in a consumer product context raises governance and accountability questions for tech-driven product rollouts — relevant talking point for clients managing technology risk and enterprise trust.",
-      "url": "https://electrek.co/2026/11/07/tesla-solar-roof-fraud-liable-experiment-lawsuit/"
+      "whyRelevant": "NIO's swap-station scale ambition represents a credible alternative charging infrastructure model that could pressure Western OEMs and charging networks — relevant context for clients evaluating EV ecosystem strategy."
     },
     {
-      "headline": "EVgo Opens First Tesla Supercharger Locations with Hundreds More Planned",
+      "headline": "Tesla Quietly Establishes Company Inside German Machine Maker EMAG — Optimus Connection Likely",
       "source": "Electrek",
-      "whyRelevant": "NACS charging network expansion by third-party operators accelerates EV infrastructure standardisation — a key dependency variable for Ford and Toyota EV adoption curve projections.",
-      "url": "https://electrek.co/2026/11/06/evgo-opens-its-first-tesla-superchargers-with-hundreds-more-planned/"
+      "whyRelevant": "Tesla embedding inside a precision machining firm in Germany strongly suggests accelerated Optimus humanoid robot manufacturing development — a signal worth tracking for clients in automotive manufacturing and industrial automation."
     },
     {
-      "headline": "Hundreds of Artex AI Hacking Tools Found Publicly Exposed on the Web",
-      "source": "TechCrunch",
-      "whyRelevant": "Proliferation of AI-powered offensive security tools in the open signals a rapidly escalating enterprise cyber risk environment — directly relevant for clients undergoing AI-led digital transformation without mature security postures.",
-      "url": "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/"
+      "headline": "Kia, Lucid, and Volkswagen Slash EV Prices by $10,000+ for Black Friday",
+      "source": "Electrek",
+      "whyRelevant": "Aggressive EV discounting across multiple OEMs points to sustained demand softness and margin pressure — a structural market dynamic clients in automotive retail, fleet, and EV financing need to factor into 2027 planning."
+    },
+    {
+      "headline": "Stellantis Exits WEC and Formula E Racing to Refocus on High-Performance Road Cars",
+      "source": "Car and Driver",
+      "whyRelevant": "Stellantis withdrawing from Formula E — the premier electric motorsport series — is a strategic retreat that may reflect broader uncertainty about EV brand-building ROI, relevant for clients assessing automotive sponsorship and electrification positioning."
     }
   ]
 }
