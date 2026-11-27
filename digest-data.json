@@ -1,50 +1,61 @@
   {
+  "digestDate": "2026-11-27",
   "stories": [
     {
-      "source": "",
-      "headline": "",
-      "whatHappened": "",
-      "clientTalkingPoint": ""
-    },
-    {
       "source": "MIT Technology Review",
-      "headline": "AI's Insatiable Energy Appetite Is Fueling a US Natural Gas Boom — A Strategic Risk for Enterprise AI Roadmaps",
-      "whatHappened": "MIT Technology Review reports that the rapid expansion of data centers to support AI workloads is directly driving a resurgence in US natural gas infrastructure investment, creating new energy dependency and ESG risks for enterprises scaling AI.",
-      "clientTalkingPoint": "As you scale AI, your energy strategy becomes your AI strategy — clients building large-scale AI infrastructure need to account for power procurement, carbon commitments, and regulatory exposure now, not after the data center is built."
+      "headline": "AI's Insatiable Energy Appetite Is Fueling a U.S. Natural Gas Boom — A Strategic Risk for Enterprise AI Commitments",
+      "whatHappened": "MIT Technology Review reports that the surge in data center construction driven by AI workloads is directly driving a new wave of natural gas power plant investment across the United States.",
+      "clientTalkingPoint": "When your clients make AI transformation commitments, they need to price in the energy infrastructure risk — the grid constraints and fossil fuel dependencies tied to data center expansion are becoming a material cost and ESG governance issue, not just a utility footnote.",
+      "originalTitle": "How data centers are driving a US natural-gas boom",
+      "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
+      "topic": "AI & Enterprise",
+      "urgency": "High"
     },
     {
       "source": "Electrek",
-      "headline": "Toyota's First Extended-Range EV Signals a Major Powertrain Strategy Pivot Away from Pure BEV",
-      "whatHappened": "Toyota is set to unveil its first extended-range EV (EREV), a Highlander-sized vehicle, signaling a strategic shift toward range-extended architectures as the automaker navigates BEV adoption headwinds.",
-      "clientTalkingPoint": "Toyota's EREV move tells you everything about where the mass-market is heading — not pure BEV at scale yet, but a pragmatic bridge technology that buys time while charging infrastructure matures; OEMs betting exclusively on BEV timelines need to pressure-test those assumptions."
+      "headline": "Toyota's First Extended-Range EV Reveals a Critical Strategic Pivot Away from Pure Hybrid Dependence",
+      "whatHappened": "Toyota is about to unveil its first extended-range electric vehicle (EREV), a Highlander-sized model that signals the company is finally moving beyond its long-held hybrid-first stance toward a plug-in extended architecture.",
+      "clientTalkingPoint": "Toyota's EREV move is a bellwether moment — it tells clients in automotive supply chains and mobility that the industry's most conservative major OEM is now conceding that electrification timelines are non-negotiable, which should accelerate supplier and dealer transformation planning.",
+      "originalTitle": "Toyota is about to unveil its first extended-range EV, and it looks like the Highlander",
+      "url": "https://electrek.co/2026/11/25/toyota-reveal-first-erev-looks-like-highlander/",
+      "topic": "EV & Mobility",
+      "urgency": "High"
     },
     {
       "source": "Electrek",
-      "headline": "Waymo Robotaxi Vandalism in Denver Exposes the Social Acceptance Gap That Could Stall Autonomous Deployment",
-      "whatHappened": "A Denver resident repeatedly trapped and vandalized Waymo robotaxis using traffic cones and eggs, highlighting growing public hostility toward autonomous vehicles operating in residential areas.",
-      "clientTalkingPoint": "Technology readiness and public readiness are not the same curve — autonomous mobility clients need community engagement and change management strategies as seriously as they need software validation, or deployment timelines will be set by public backlash, not engineering milestones."
+      "headline": "Waymo Robotaxis Face Public Backlash in Denver — A Warning Signal for Autonomous Deployment Strategy",
+      "whatHappened": "A Denver resident repeatedly trapped and vandalized Waymo robotaxis using traffic cones and eggs, highlighting growing public friction against autonomous vehicle rollouts in new markets.",
+      "clientTalkingPoint": "Technology readiness and regulatory approval are necessary but not sufficient for AV deployment — this incident is a reminder that community trust and change management are the hidden critical path in any autonomous mobility transformation, and clients expanding AV programs need a social license strategy, not just a technical one.",
+      "originalTitle": "Denver man traps Waymo robotaxis with cones, eggs them at least 30 times",
+      "url": "https://electrek.co/2026/11/26/denver-man-cones-eggs-waymo-robotaxis/",
+      "topic": "EV & Mobility",
+      "urgency": "Medium"
     }
   ],
   "additionalHeadlines": [
     {
-      "headline": "Tesla Sets Up Entity at German Machine Maker EMAG HQ — Optimus Manufacturing Ambitions Crystallize",
+      "headline": "EU Delays Tesla Full Self-Driving Approval Vote to December 15 — Regulatory Uncertainty Continues",
       "source": "Electrek",
-      "whyRelevant": "Tesla quietly establishing a presence inside a precision machining company in Germany strongly suggests accelerating Optimus robot manufacturing capability — relevant for clients tracking Tesla's transformation from automaker to robotics/AI hardware platform."
+      "whyRelevant": "Ongoing EU regulatory friction around Tesla FSD is a live case study for clients navigating autonomous feature approvals across jurisdictions — directly relevant to mobility transformation timelines.",
+      "url": "https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/"
     },
     {
-      "headline": "NIO Targets 10,000 Battery Swap Stations and $52B Battery Asset Base by 2030",
+      "headline": "NIO Targets 10,000 Battery Swap Stations and $52B Battery Investment by 2030",
       "source": "Electrek",
-      "whyRelevant": "NIO's swap-as-a-service model at this scale represents a fundamentally different EV infrastructure paradigm to charging networks — a strategic reference point for clients evaluating fleet electrification and energy-as-a-service business models."
+      "whyRelevant": "NIO's swap infrastructure scale ambition represents an alternative EV ecosystem model that challenges Western charging paradigms — relevant for clients assessing China EV competition and infrastructure strategy.",
+      "url": "https://electrek.co/2026/11/25/nio-10000-battery-swap-stations-52-billion-batteries-2030/"
     },
     {
-      "headline": "EU Delays Tesla Full Self-Driving Approval Vote Again, Now Scheduled for December 15",
+      "headline": "Tesla Quietly Establishes Company at German Machine Maker EMAG's HQ — Optimus Robot Manufacturing Signal",
       "source": "Electrek",
-      "whyRelevant": "Repeated regulatory delays on FSD approval in the EU signal that autonomous driving certification timelines remain deeply uncertain in major markets — critical context for automotive clients with European AV deployment roadmaps."
+      "whyRelevant": "Tesla embedding inside a precision machining firm in Germany strongly suggests accelerating Optimus humanoid robot manufacturing capability development — a strategic signal for clients tracking Tesla's industrial AI and robotics ambitions.",
+      "url": "https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus/"
     },
     {
-      "headline": "Kia, Lucid, and Volkswagen Cut EV Prices by $10,000+ for Black Friday — Demand Pressure Persists",
+      "headline": "Kia, Lucid, and Volkswagen Slash EV Prices by $10,000+ for Black Friday — Demand Pressure Intensifies",
       "source": "Electrek",
-      "whyRelevant": "Aggressive discounting across multiple EV brands points to sustained demand softness and margin compression industry-wide, reinforcing the case that EV business model transformation — not just product launches — is the core challenge for OEM clients."
+      "whyRelevant": "Aggressive price discounting across multiple EV brands signals persistent demand softness and margin compression, a critical input for clients planning EV business cases or fleet electrification ROI models.",
+      "url": "https://electrek.co/2026/11/25/kia-lucid-vw-slash-ev-prices-by-10000-black-friday/"
     }
   ]
 }
